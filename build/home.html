@@ -160,12 +160,13 @@
   <div class="wrap wide">
     <div class="sec-head">
       <span class="eyebrow">הכלים שאני עובדת איתם</span>
-      <h2>שלושה צעדים, שלושה כלים</h2>
-      <p class="lead">לראות לאן הכסף הולך, למצוא כסף שמגיע לך, ולתת לו לעבוד.</p>
+      <h2>ארבעה כלים שעושים סדר בכסף של הבית</h2>
+      <p class="lead">לראות לאן הכסף הולך, למצוא כסף שמגיע לך, להוריד את ההחזר של המשכנתא, ולתת לכסף לעבוד.</p>
     </div>
-    <div class="follow-grid">
+    <div class="follow-grid tools-grid">
       <a class="follow-card" data-aff="riseup" href="https://bit.ly/4dH417d" target="_blank" rel="sponsored noopener"><span class="ico">📲</span><h3>התזרים: RiseUp</h3><p>מתחברת לחשבון הבנק ולכרטיסי האשראי ומראה לך כל חודש כמה נכנס, כמה יצא ולאן.</p><span class="more">להתחיל עם RiseUp ↗</span></a>
       <a class="follow-card" data-aff="tax" href="https://www.finupp.meitavdash.co.il/p/adi" target="_blank" rel="sponsored noopener"><span class="ico">🧾</span><h3>החזר מס: Finupp</h3><p>בדיקה אם מגיע לך החזר מס, מבית מיטב. אפשר לבקש החזר עד 6 שנים אחורה. כדאי לבדוק גם לבן/בת הזוג.</p><span class="more">לבדיקת החזר מס ↗</span></a>
+      <a class="follow-card" data-aff="perlmash" href="https://www.perlmash.co.il/%D7%9E%D7%97%D7%A9%D7%91%D7%95%D7%9F/?utm_source=adi&amp;utm_medium=1&amp;utm_campaign=1" target="_blank" rel="sponsored noopener"><span class="ico">🏠</span><h3>מחזור משכנתא: שי פרל</h3><p>מחשבון שבודק אם מחזור המשכנתא שלך יכול להוריד את ההחזר החודשי או את סך הריבית שתשלמי.</p><span class="more">לבדיקת מחזור משכנתא ↗</span></a>
       <div class="follow-card brk-card"><span class="ico">📈</span><h3>תיק השקעות על השם שלך</h3><p>בתי ההשקעות שאמא משקיעה עובדת איתם:</p>
         <div class="brk-logos">
           <a data-aff="fair" href="https://go.fair.co.il/mominvest" target="_blank" rel="sponsored noopener"><img src="/assets/brokers/fair.svg" alt="פייר" loading="lazy"></a>
@@ -188,6 +189,8 @@
 .brk-logos a:hover{transform:translateY(-2px)}
 .brk-logos img{max-width:100%;max-height:30px;object-fit:contain}
 .brk-card:hover{transform:none}
+.tools-grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:700px){.tools-grid{grid-template-columns:1fr}}
 .vids-more-wrap{margin-top:26px}
 @media(min-width:561px){.vids:not(.open) .vid.more{display:none}}
 @media(max-width:560px){.vids-more-wrap{display:none}}

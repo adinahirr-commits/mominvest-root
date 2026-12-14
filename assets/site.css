@@ -248,8 +248,7 @@ html.a11y-noanim *{animation:none!important;transition:none!important;scroll-beh
 .wa-row figure{break-inside:avoid;display:inline-block;width:100%;margin:0 0 18px;background:var(--canvas);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
 .wa-row img{border-radius:12px;width:100%}
 .wa-row figcaption{font-weight:800;font-size:.98rem;margin-top:10px}
-.wa-more-wrap{display:none}
-@media(max-width:800px){.wa-row{columns:1}.wa-row:not(.open) .wa-x{display:none}.wa-more-wrap{display:block}}
+@media(max-width:800px){.wa-row{columns:1}}
 
 /* photo strip */
 .strip-sec{padding:clamp(48px,6vw,80px) 0 0;background:var(--canvas)}

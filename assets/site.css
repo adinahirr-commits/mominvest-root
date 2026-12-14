@@ -243,11 +243,13 @@ html.a11y-noanim *{animation:none!important;transition:none!important;scroll-beh
 .vid blockquote b{display:block;margin-top:6px;color:var(--pink-text);font-weight:800;font-size:.95rem}
 @media(max-width:900px){.vids{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px;margin-inline:-20px;padding-inline:20px}.vid{flex:0 0 78%;scroll-snap-align:start}}
-.wa-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-.wa-row figure{margin:0;background:var(--canvas);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
+.wa-h{text-align:center;margin-top:48px;font-size:clamp(1.25rem,3.4vw,1.6rem)}
+.wa-row{columns:3 240px;column-gap:18px;margin-top:22px}
+.wa-row figure{break-inside:avoid;display:inline-block;width:100%;margin:0 0 18px;background:var(--canvas);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}
 .wa-row img{border-radius:12px;width:100%}
 .wa-row figcaption{font-weight:800;font-size:.98rem;margin-top:10px}
-@media(max-width:800px){.wa-row{grid-template-columns:1fr}}
+.wa-more-wrap{display:none}
+@media(max-width:800px){.wa-row{columns:1}.wa-row:not(.open) .wa-x{display:none}.wa-more-wrap{display:block}}
 
 /* photo strip */
 .strip-sec{padding:clamp(48px,6vw,80px) 0 0;background:var(--canvas)}
